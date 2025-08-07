@@ -41,21 +41,6 @@ The main objective of this project is to build a system that is capable of:
 
 ---
 
-## 📂 Project Structure
-
-
-carla-autonomous-driving/
-│
-├── models/                  # Pre-trained models for lane detection
-├── utils/                   # Helper functions and processing scripts
-├── main.py                  # Main script with custom game loop
-├── requirements.txt         # Required Python packages
-├── README.md                # Project documentation
-└── …                      # Additional modules and configs
-
-
----
-
 ## 🔍 How It Works
 
 1. The CARLA server runs in synchronous mode.
@@ -85,14 +70,6 @@ carla-autonomous-driving/
 - Python 3.8+
 - [CARLA Simulator](https://carla.org/)
 - NVIDIA GPU (for PyTorch models, optional)
-- pip packages: see `requirements.txt`
-
-### Installation
-
-```bash
-git clone https://github.com/braunBenjamin123/Autonomous-Driving-System-in-CARLA-Simulator-Lane-Detection-Vehicle-Following-Traffic-Interpretation.git
-cd carla-autonomous-driving
-pip install -r requirements.txt
 
 
 This project is for educational and demonstration purposes.
